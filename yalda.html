@@ -1,0 +1,528 @@
+```html
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>یلدا | نور بر تاریکی پیروز است</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+:root{
+ --navy:#101c35;
+ --blue:#183c59;
+ --turq:#258b88;
+ --gold:#d8b46e;
+ --red:#a51e37;
+ --cream:#f3e5c7;
+}
+
+body{
+ margin:0;
+ background:var(--navy);
+ color:var(--cream);
+ font-family:Vazirmatn,Tahoma,sans-serif;
+ overflow-x:hidden;
+}
+
+header{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:17px 7%;
+ background:#0b152a;
+ border-bottom:2px solid var(--gold);
+}
+
+.logo{
+ font-size:22px;
+ color:var(--gold);
+ font-weight:800;
+}
+
+nav a{
+ color:var(--cream);
+ text-decoration:none;
+ margin:0 10px;
+ font-size:13px;
+}
+
+nav a:hover{color:var(--gold)}
+
+.hero{
+ text-align:center;
+ padding:55px 15px 35px;
+ background:
+ radial-gradient(ellipse at center,#275b66,#172d48 65%,#101c35);
+ position:relative;
+}
+
+.frame{
+ max-width:900px;
+ margin:auto;
+ padding:35px 15px;
+ border:3px double var(--gold);
+ outline:1px solid #d8b46e55;
+ outline-offset:6px;
+ position:relative;
+}
+
+.eyebrow{
+ color:var(--gold);
+ letter-spacing:2px;
+ font-size:13px;
+}
+
+h1{
+ color:#f5d89d;
+ font-size:clamp(35px,7vw,65px);
+ margin:18px 0;
+ text-shadow:0 0 25px #e4bb6a66;
+}
+
+.hero p{
+ line-height:2.4;
+ color:#f1dfc5;
+ font-size:14px;
+}
+
+.ornament{
+ color:var(--gold);
+ font-size:25px;
+ margin:12px;
+}
+
+button{
+ font-family:inherit;
+ background:linear-gradient(135deg,#e7cb8d,#b38a4b);
+ color:#211b24;
+ border:1px solid #ffe2a5;
+ padding:12px 25px;
+ cursor:pointer;
+ font-weight:800;
+ border-radius:4px;
+ transition:.3s;
+}
+
+button:hover{
+ transform:translateY(-3px);
+ box-shadow:0 5px 25px #e9c77c55;
+}
+
+/* سفره یلدای ایرانی */
+
+.sofreh{
+ max-width:750px;
+ margin:35px auto 10px;
+ padding:25px 15px;
+ position:relative;
+ background:
+ repeating-linear-gradient(45deg,#244e68 0 8px,#1c405d 8px 16px);
+ border:5px double #d6b36d;
+ border-radius:48% 48% 12px 12px / 18% 18% 12px 12px;
+ box-shadow:0 15px 35px #0008,inset 0 0 35px #091a2b;
+}
+
+.sofreh:before{
+ content:"✿  ❋  ✿  ❋  ✿  ❋  ✿";
+ display:block;
+ color:#e4c27e;
+ font-size:17px;
+ letter-spacing:8px;
+ margin-bottom:15px;
+}
+
+.table-items{
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ justify-content:center;
+ gap:18px;
+}
+
+.item{
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ justify-content:center;
+ min-width:105px;
+ animation:float 4s ease-in-out infinite;
+}
+
+.item:nth-child(even){animation-delay:1s}
+
+.item span{
+ font-size:12px;
+ color:#f3d9a1;
+ margin-top:5px;
+}
+
+@keyframes float{
+ 50%{transform:translateY(-6px)}
+}
+
+.fruit{
+ width:125px;
+ height:140px;
+ filter:drop-shadow(0 10px 10px #0008);
+}
+
+.bowl{
+ width:145px;
+ height:110px;
+}
+
+.watermelon{
+ font-size:75px;
+ filter:drop-shadow(0 8px 8px #0008);
+}
+
+.nuts{
+ font-size:62px;
+}
+
+.hafez{
+ width:85px;
+ height:95px;
+ background:linear-gradient(135deg,#8c293a,#4c182b);
+ border:3px double var(--gold);
+ border-radius:5px;
+ display:grid;
+ place-items:center;
+ color:#f1d59a;
+ font-size:35px;
+ box-shadow:0 8px 15px #0007;
+}
+
+.candles{
+ font-size:55px;
+ filter:drop-shadow(0 0 12px #f4ba57);
+}
+
+.sofreh:after{
+ content:"❋  ✿  ❋  ✿  ❋  ✿  ❋";
+ display:block;
+ color:#e4c27e;
+ font-size:17px;
+ letter-spacing:8px;
+ margin-top:20px;
+}
+
+/* بخش های سایت */
+
+.section{
+ text-align:center;
+ padding:40px 18px;
+}
+
+.section h2{
+ color:var(--gold);
+ font-size:26px;
+}
+
+.subtitle{
+ font-size:12px;
+ color:#c8bba7;
+}
+
+.box{
+ max-width:620px;
+ margin:22px auto;
+ padding:28px 20px;
+ background:#ffffff0b;
+ border:2px double #cda85d88;
+ box-shadow:0 10px 35px #0004;
+ line-height:2.5;
+}
+
+.memory{background:#0b1c31}
+
+.memory-icon{
+ font-size:48px;
+}
+
+.gold{color:#e9c77c}
+
+.fortune{
+ background:linear-gradient(180deg,#172e49,#102039);
+}
+
+#fortuneText{
+ color:#f5d99e;
+ font-size:19px;
+ white-space:pre-line;
+}
+
+#interpretation{
+ font-size:13px;
+ color:#e4d8c8;
+}
+
+.hidden{display:none!important}
+
+#result{
+ margin-top:20px;
+ animation:show .7s ease;
+}
+
+@keyframes show{
+ from{opacity:0;transform:translateY(15px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+footer{
+ text-align:center;
+ padding:35px 15px;
+ background:#080f20;
+ border-top:3px double var(--gold);
+ line-height:2.5;
+}
+
+.final-text{
+ font-size:27px;
+ color:#f2d18a;
+ font-weight:800;
+ text-shadow:0 0 20px #e8bb6b66;
+}
+
+@media(max-width:600px){
+ header{padding:14px 5%}
+ nav a{margin:0 4px;font-size:11px}
+ .frame{padding:30px 8px}
+ .sofreh{padding:20px 8px}
+ .item{min-width:85px}
+ .fruit{width:105px}
+ .box{padding:22px 15px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">✦ شب یلدا ✦</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#sofreh">سفره یلدا</a>
+  <a href="#memory">یادها</a>
+  <a href="#fortune">فال</a>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <div class="frame">
+
+  <div class="eyebrow">به نام ایران · شب چله ۱۴۰۵</div>
+
+  <div class="ornament">✺ ❋ ✺</div>
+
+  <h1>شب یلدای ایرانی</h1>
+
+  <p>
+   شبی به بلندای تاریخ،
+   <br>
+   به سرخی انار و گرمای مهر،
+   <br>
+   به زیبایی قصه‌های سرزمینمان.
+  </p>
+
+  <div class="ornament">❋</div>
+
+  <button onclick="openLetter()">گشودن نامه یلدا</button>
+
+  <div id="letter" class="box hidden">
+   <h2 class="gold">یلدا مبارک</h2>
+   امید که روشنایی در دل‌ها،
+   آرامش در خانه‌ها
+   و مهر در میان ایرانیان جاری باشد.
+  </div>
+
+ </div>
+</section>
+
+<!-- سفره سنتی -->
+
+<section class="section" id="sofreh">
+
+ <div class="ornament">✿ ❋ ✿</div>
+ <h2>سفره شب چله</h2>
+ <div class="subtitle">به رسم زیبای نیاکانمان</div>
+
+ <div class="sofreh">
+
+  <div class="table-items">
+
+   <!-- انار کامل -->
+   <div class="item">
+    <svg class="fruit" viewBox="0 0 130 145">
+     <defs>
+      <radialGradient id="pomegranateColor" cx="35%" cy="25%">
+       <stop offset="0%" stop-color="#f35c65"/>
+       <stop offset="55%" stop-color="#bd203e"/>
+       <stop offset="100%" stop-color="#70142c"/>
+      </radialGradient>
+     </defs>
+     <path d="M65 34 C43 13 32 21 38 39
+      C13 45 12 77 25 103
+      C40 132 91 135 107 102
+      C120 76 111 45 91 39
+      C97 20 80 13 65 34Z"
+      fill="url(#pomegranateColor)"
+      stroke="#e8b65f" stroke-width="2"/>
+     <path d="M65 35 L58 12 L70 25 L79 8
+      L80 35 L98 25 L85 43 L65 37
+      L43 43 L32 26 L55 34Z"
+      fill="#31744b" stroke="#d6b36d" stroke-width="2"/>
+     <path d="M44 51 Q30 72 43 94"
+      fill="none" stroke="#ff9b94" stroke-width="3" opacity=".6"/>
+     <ellipse cx="46" cy="62" rx="8" ry="15"
+      fill="#ffb5a0" opacity=".2"/>
+    </svg>
+    <span>انار سرخ</span>
+   </div>
+
+   <!-- کاسه دانه انار -->
+   <div class="item">
+    <svg class="bowl" viewBox="0 0 150 115">
+     <ellipse cx="75" cy="45" rx="65" ry="30"
+      fill="#b97842" stroke="#e6c27b" stroke-width="4"/>
+     <ellipse cx="75" cy="43" rx="56" ry="23"
+      fill="#66152b" stroke="#e6b866" stroke-width="2"/>
+     <g fill="#e83c52" stroke="#ffb08a" stroke-width="1">
+      <path d="M36 40 Q29 29 39 29 Q50 33 43 43Z"/>
+      <path d="M54 33 Q48 20 58 22 Q69 29 61 39Z"/>
+      <path d="M75 41 Q66 27 78 25 Q90 30 82 43Z"/>
+      <path d="M94 34 Q88 22 99 24 Q110 30 102 40Z"/>
+      <path d="M112 44 Q105 33 115 31 Q125 40 119 48Z"/>
+      <path d="M48 51 Q40 39 51 39 Q61 45 54 54Z"/>
+      <path d="M69 53 Q60 42 71 39 Q83 46 76 56Z"/>
+      <path d="M90 52 Q83 39 94 40 Q105 47 97 55Z"/>
+      <path d="M107 53 Q101 44 111 43 Q120 50 114 57Z"/>
+     </g>
+     <path d="M12 47 Q25 105 75 106 Q125 105 138 47"
+      fill="#a45b35" stroke="#e6c27b" stroke-width="4"/>
+     <path d="M29 73 Q75 92 121 73"
+      fill="none" stroke="#edc783" stroke-width="2"/>
+    </svg>
+    <span>دانه‌های انار</span>
+   </div>
+
+   <div class="item">
+    <div class="watermelon">🍉</div>
+    <span>هندوانه</span>
+   </div>
+
+   <div class="item">
+    <div class="hafez">ح</div>
+    <span>دیوان حافظ</span>
+   </div>
+
+   <div class="item">
+    <div class="candles">🕯️</div>
+    <span>شمع و روشنایی</span>
+   </div>
+
+   <div class="item">
+    <div class="nuts">🥜</div>
+    <span>آجیل شب چله</span>
+   </div>
+
+  </div>
+
+ </div>
+</section>
+
+<section class="section memory" id="memory">
+
+ <div class="memory-icon">🕯️</div>
+ <h2>به یاد جاویدنامان</h2>
+ <div class="subtitle">نام‌هایی ماندگار در قلب و حافظه</div>
+
+ <div class="box">
+  <p>
+   در شب قصه‌ها و خاطره‌ها،
+   یاد آن‌هایی را گرامی می‌داریم
+   که نامشان در حافظه و قلب‌ها زنده است.
+   <br><br>
+   <strong class="gold">
+    یادشان گرامی؛ با احترام، عشق و امید.
+   </strong>
+  </p>
+  🕯️ ✦ 🕯️
+ </div>
+
+</section>
+
+<section class="section fortune" id="fortune">
+
+ <div class="ornament">✺</div>
+ <h2>فال شب یلدای تو</h2>
+ <div class="subtitle">نیت کن و به رسم ایرانیان فال بگیر</div>
+
+ <div class="box">
+  <div style="font-size:38px">📜</div>
+  <p>چشم‌هایت را ببند و نیت کن...</p>
+  <button onclick="getFortune()">گرفتن فال ✦</button>
+
+  <div id="result" class="hidden">
+   <h3 id="fortuneTitle" class="gold"></h3>
+   <div id="fortuneText"></div>
+   <p id="interpretation"></p>
+   <small>این نوشته‌ها نمادین و برای سرگرمی هستند.</small>
+  </div>
+ </div>
+
+</section>
+
+<footer>
+ <div class="ornament">❋ ✿ ❋</div>
+ <div class="final-text">نور بر تاریکی پیروز است.</div>
+ <p>یلدا مبارک · زنده باد ایران</p>
+ <small>YALDA NIGHT · ۱۴۰۵</small>
+</footer>
+
+<script>
+function openLetter(){
+ const letter=document.getElementById("letter");
+ letter.classList.remove("hidden");
+ letter.scrollIntoView({behavior:"smooth",block:"center"});
+}
+
+const fortunes=[
+ {
+ title:"فال روشنایی",
+ poem:"پس از شب تاریک، صبحی خواهد رسید؛\nامید را در دل نگه دار.",
+ meaning:"این فال نمادی از امید، صبر و آغاز روزهای تازه است."
+ },
+ {
+ title:"فال آرزو",
+ poem:"هر دانه در دل خاک،\nروزی قصه شکفتن دارد.",
+ meaning:"برای آرزوهایت تلاش کن و به مسیرت اعتماد داشته باش."
+ },
+ {
+ title:"فال مهر",
+ poem:"خانه‌ای که مهر در آن جاری است،\nاز سرمای زمستان نمی‌هراسد.",
+ meaning:"قدر مهربانی و آدم‌های ارزشمند زندگی‌ات را بدان."
+ },
+ {
+ title:"فال آغاز",
+ poem:"هر شب اگرچه بلند باشد،\nسپیده سرانجام از راه می‌رسد.",
+ meaning:"هر روز فرصتی برای یادگیری و شروعی تازه است."
+ }
+];
+
+function getFortune(){
+ const f=fortunes[Math.floor(Math.random()*fortunes.length)];
+ document.getElementById("fortuneTitle").textContent=f.title;
+ document.getElementById("fortuneText").textContent=f.poem;
+ document.getElementById("interpretation").textContent=f.meaning;
+ document.getElementById("result").classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
+```
